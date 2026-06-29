@@ -1,0 +1,41 @@
+{
+  "name": "@zodyac/safe-wrap",
+  "description": "Type-safe Result wrapping for sync & async code — wrap/unwrap, combinators, retry and timeout, no exceptions",
+  "author": "bebrasmell",
+  "private": false,
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/git-zodyac/safe-wrap.git"
+  },
+  "version": "0.1.0",
+  "license": "MIT",
+  "publish": {
+    "include": [
+      "src/**/*",
+      "README.md"
+    ],
+    "exclude": [
+      "docs/**/*",
+      ".vscode/**/*",
+      ".github/**/*",
+      "artifacts/**/*",
+      "node_modules/**/*",
+      "dist/**/*",
+      ".editorconfig",
+      ".gitignore",
+      "tsconfig.json",
+      "tsconfig.spec.json",
+      "biome.json",
+      "CHANGELOG.md",
+      "CONTRIBUTING.md",
+      "tsup.config.ts",
+      "vitest.config.ts",
+      "src/test-setup.ts",
+      "**/*.test.ts",
+      "**/*.spec.ts"
+    ]
+  },
+  "exports": {
+    ".": "./src/index.ts"
+  }
+}
