@@ -1,6 +1,10 @@
 # @zodyac/safe-wrap
 
-![coverage](./badges/coverage.svg)
+[![npm version](https://img.shields.io/npm/v/@zodyac/safe-wrap.svg)](https://www.npmjs.com/package/@zodyac/safe-wrap)
+[![npm downloads](https://img.shields.io/npm/dm/@zodyac/safe-wrap.svg)](https://www.npmjs.com/package/@zodyac/safe-wrap)
+[![minzipped size](https://img.shields.io/bundlephobia/minzip/@zodyac/safe-wrap.svg)](https://bundlephobia.com/package/@zodyac/safe-wrap)
+[![types](https://img.shields.io/npm/types/@zodyac/safe-wrap.svg)](https://www.npmjs.com/package/@zodyac/safe-wrap)
+[![license](https://img.shields.io/npm/l/@zodyac/safe-wrap.svg)](./LICENSE)
 
 Type-safe `Result` wrapping for sync & async TypeScript — turn throwing code into
 a discriminated `{ result, error }` union, with combinators, retry and timeout.
@@ -8,8 +12,6 @@ No exceptions to forget, no `any` from a `catch`.
 
 ```bash
 npm i @zodyac/safe-wrap
-# or
-bunx jsr add @zodyac/safe-wrap
 ```
 
 ## Why
